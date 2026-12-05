@@ -1,0 +1,7 @@
+item,label,patent_k,patent_n,paper_k,paper_n,all_k,all_n,share,ci_lo,ci_hi
+P1_stated,P1  preservation stated,0,3,2,15,2,18,0.1111111111111111,0.031018868453582787,0.3280024486660421
+P2_measured,P2  preservation measured vs tolerance,0,3,0,15,0,18,0.0,0.0,0.1758845505823749
+P3_any_metric,P3  any numeric fidelity metric,0,3,14,15,14,18,0.7777777777777778,0.5478497354769452,0.90999218086618
+R1_artefact,R1  per-pixel change artefact,0,3,0,15,0,18,0.0,0.0,0.1758845505823749
+R2_tolerance,R2  tolerance for acceptable change,0,3,0,15,0,18,0.0,0.0,0.1758845505823749
+R3_code_released,R3  code or weights released,0,0,9,15,9,15,0.6,0.357464427565077,0.8017577191740534
